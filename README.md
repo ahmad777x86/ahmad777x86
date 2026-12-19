@@ -14,8 +14,8 @@
 ---
 
 ### 🚀 About Me
-- 🎓 **CS Undergraduate** learning **Machine Learning & the Pure Maths** behind it.
-- 🛠️ Building deep learning architectures, custom GPU kernels (Triton), and low-level systems in C++ & Python.
+- 🎓 **CS Undergraduate** learning **Deep Learning & the Pure Maths** behind it.
+- 🛠️ Building deep learning architectures (Pytorch), custom GPU kernels (CUDA), and low-level systems in C++ and x86.
 - 📝 Organizing structured knowledge graphs and study notes in **Obsidian**.
 
 ---
@@ -26,13 +26,12 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 #### 🧠 AI / ML & Mathematics
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -66,11 +65,10 @@
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
 | **[Neural Network from Scratch](https://github.com/ahmad777x86/Neural-Network-from-Scratch)** | C++, Python | Native forward/backward propagation & gradient descent without high-level ML frameworks. |
-| **[N Gram Model](https://github.com/ahmad777x86/N-Gram-Model)** | C++ | Low-level language model built from scratch with custom tokenization, sliding context windows, and probability calculations. |
+| **[Transformer Implementation](https://github.com/ahmad777x86/Transformer-Implementation)** | Pytorch | Custom from-scratch implementation of miniGPT architecture. |
+| **[N Gram Model](https://github.com/ahmad777x86/N-Gram-Model)** | C++ | Low-level language model built from scratch with custom linear algebra engine, tokenization, and sliding context windows. |
 | **[ResNet Implmentation](https://huggingface.co/spaces/ahmad-777/ResNet-Implementation)** | PyTorch, Gradio | Implementation of resnet-18 with custom residual blocks. |
-| **[MediCore Hospital Management](https://github.com/ahmad777x86/MediCore-OOP-Project)** | C++, Raylib | Object-oriented institutional system built with modular graphics rendering. |
-| **[Cosmic Conquest: Battle for the Void](https://mahmad777.itch.io/cosmic-conquest-battle-for-the-void)** | Unity, C# | Sci-fi 2D game featuring deep lore and challenging mechanics. |
-| **Underground Heist** | Unity, C# | Dystopian hyper-casual game featuring high-tech grappling mechanics. |
+| **[Cosmic Conquest: Battle for the Void](https://mahmad777.itch.io/cosmic-conquest-battle-for-the-void)** | Unity, C# | A 2D story based game, a passionate project made by young me. |
 
 ---
 
