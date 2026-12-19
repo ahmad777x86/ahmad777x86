@@ -4,11 +4,6 @@
 
   ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61AFEF&center=true&vcenter=true&width=550&lines=AI%2FML+%26+Pure+Mathematics+Enthusiast;Game+Dev+%26+Low-Level+Systems+Dev;Building+Deep+Learning+Models+from+Scratch)
 
-  <p>
-    <a href="https://huggingface.com/ahmad-777"><img src="https://img.shields.io/badge/HuggingFace-ahmad--777%2FMNIST--Simplest-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space"/></a>
-    <a href="https://mahmad777.itch.io/cosmic-conquest-battle-for-the-void"><img src="https://img.shields.io/badge/Itch.io-Cosmic%20Conquest-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io Game"/></a>
-  </p>
-
 </div>
 
 ---
